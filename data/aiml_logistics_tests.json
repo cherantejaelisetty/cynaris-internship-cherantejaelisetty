@@ -1,0 +1,552 @@
+[
+  {
+    "test_id": "LG-TC-001",
+    "input": {
+      "distance_km": 149,
+      "weight_kg": 293.8,
+      "mode": "Air",
+      "avg_load_pct": 45.8
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-002",
+    "input": {
+      "distance_km": 599,
+      "weight_kg": 363.7,
+      "mode": "Air",
+      "avg_load_pct": 40.7
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-003",
+    "input": {
+      "distance_km": 67,
+      "weight_kg": 429.0,
+      "mode": "Air",
+      "avg_load_pct": 41.3
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-004",
+    "input": {
+      "distance_km": 391,
+      "weight_kg": 117.2,
+      "mode": "Rail",
+      "avg_load_pct": 85.3
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-005",
+    "input": {
+      "distance_km": 211,
+      "weight_kg": 211.6,
+      "mode": "Rail",
+      "avg_load_pct": 77.8
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-006",
+    "input": {
+      "distance_km": 175,
+      "weight_kg": 247.0,
+      "mode": "Air",
+      "avg_load_pct": 63.2
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-007",
+    "input": {
+      "distance_km": 1823,
+      "weight_kg": 49.1,
+      "mode": "Rail",
+      "avg_load_pct": 42.0
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-008",
+    "input": {
+      "distance_km": 2182,
+      "weight_kg": 98.0,
+      "mode": "Rail",
+      "avg_load_pct": 67.2
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-009",
+    "input": {
+      "distance_km": 738,
+      "weight_kg": 22.2,
+      "mode": "Rail",
+      "avg_load_pct": 98.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-010",
+    "input": {
+      "distance_km": 1404,
+      "weight_kg": 134.5,
+      "mode": "Rail",
+      "avg_load_pct": 45.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-011",
+    "input": {
+      "distance_km": 2022,
+      "weight_kg": 284.6,
+      "mode": "Air",
+      "avg_load_pct": 61.2
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-012",
+    "input": {
+      "distance_km": 2172,
+      "weight_kg": 42.5,
+      "mode": "Road",
+      "avg_load_pct": 67.5
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-013",
+    "input": {
+      "distance_km": 915,
+      "weight_kg": 97.9,
+      "mode": "Road",
+      "avg_load_pct": 68.1
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-014",
+    "input": {
+      "distance_km": 1726,
+      "weight_kg": 292.2,
+      "mode": "Rail",
+      "avg_load_pct": 54.6
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-015",
+    "input": {
+      "distance_km": 418,
+      "weight_kg": 303.7,
+      "mode": "Rail",
+      "avg_load_pct": 93.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-016",
+    "input": {
+      "distance_km": 2429,
+      "weight_kg": 426.8,
+      "mode": "Rail",
+      "avg_load_pct": 58.6
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-017",
+    "input": {
+      "distance_km": 752,
+      "weight_kg": 318.5,
+      "mode": "Air",
+      "avg_load_pct": 91.7
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-018",
+    "input": {
+      "distance_km": 398,
+      "weight_kg": 474.1,
+      "mode": "Air",
+      "avg_load_pct": 60.2
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-019",
+    "input": {
+      "distance_km": 1558,
+      "weight_kg": 47.5,
+      "mode": "Road",
+      "avg_load_pct": 65.1
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-020",
+    "input": {
+      "distance_km": 503,
+      "weight_kg": 278.4,
+      "mode": "Road",
+      "avg_load_pct": 50.9
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-021",
+    "input": {
+      "distance_km": 2483,
+      "weight_kg": 463.5,
+      "mode": "Air",
+      "avg_load_pct": 97.3
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-022",
+    "input": {
+      "distance_km": 387,
+      "weight_kg": 311.0,
+      "mode": "Road",
+      "avg_load_pct": 41.0
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-023",
+    "input": {
+      "distance_km": 352,
+      "weight_kg": 371.1,
+      "mode": "Rail",
+      "avg_load_pct": 93.2
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-024",
+    "input": {
+      "distance_km": 1147,
+      "weight_kg": 307.6,
+      "mode": "Air",
+      "avg_load_pct": 85.2
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-025",
+    "input": {
+      "distance_km": 696,
+      "weight_kg": 453.5,
+      "mode": "Road",
+      "avg_load_pct": 64.5
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-026",
+    "input": {
+      "distance_km": 2451,
+      "weight_kg": 287.3,
+      "mode": "Road",
+      "avg_load_pct": 57.9
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-027",
+    "input": {
+      "distance_km": 968,
+      "weight_kg": 382.3,
+      "mode": "Road",
+      "avg_load_pct": 47.8
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-028",
+    "input": {
+      "distance_km": 711,
+      "weight_kg": 302.7,
+      "mode": "Air",
+      "avg_load_pct": 79.3
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-029",
+    "input": {
+      "distance_km": 805,
+      "weight_kg": 57.2,
+      "mode": "Rail",
+      "avg_load_pct": 56.5
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-030",
+    "input": {
+      "distance_km": 452,
+      "weight_kg": 130.6,
+      "mode": "Air",
+      "avg_load_pct": 77.0
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-031",
+    "input": {
+      "distance_km": 105,
+      "weight_kg": 430.8,
+      "mode": "Road",
+      "avg_load_pct": 41.8
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-032",
+    "input": {
+      "distance_km": 1882,
+      "weight_kg": 383.5,
+      "mode": "Rail",
+      "avg_load_pct": 52.7
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-033",
+    "input": {
+      "distance_km": 1155,
+      "weight_kg": 173.3,
+      "mode": "Air",
+      "avg_load_pct": 55.8
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-034",
+    "input": {
+      "distance_km": 922,
+      "weight_kg": 464.4,
+      "mode": "Road",
+      "avg_load_pct": 74.5
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-035",
+    "input": {
+      "distance_km": 647,
+      "weight_kg": 198.6,
+      "mode": "Road",
+      "avg_load_pct": 60.6
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-036",
+    "input": {
+      "distance_km": 1146,
+      "weight_kg": 484.4,
+      "mode": "Rail",
+      "avg_load_pct": 91.4
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-037",
+    "input": {
+      "distance_km": 545,
+      "weight_kg": 431.5,
+      "mode": "Rail",
+      "avg_load_pct": 88.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-038",
+    "input": {
+      "distance_km": 1717,
+      "weight_kg": 212.8,
+      "mode": "Air",
+      "avg_load_pct": 58.9
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-039",
+    "input": {
+      "distance_km": 529,
+      "weight_kg": 133.6,
+      "mode": "Rail",
+      "avg_load_pct": 96.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-040",
+    "input": {
+      "distance_km": 761,
+      "weight_kg": 259.7,
+      "mode": "Rail",
+      "avg_load_pct": 42.3
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-041",
+    "input": {
+      "distance_km": 881,
+      "weight_kg": 282.7,
+      "mode": "Road",
+      "avg_load_pct": 97.0
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-042",
+    "input": {
+      "distance_km": 721,
+      "weight_kg": 161.1,
+      "mode": "Air",
+      "avg_load_pct": 94.6
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-043",
+    "input": {
+      "distance_km": 1304,
+      "weight_kg": 137.4,
+      "mode": "Rail",
+      "avg_load_pct": 50.7
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-044",
+    "input": {
+      "distance_km": 2357,
+      "weight_kg": 175.0,
+      "mode": "Rail",
+      "avg_load_pct": 60.4
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-045",
+    "input": {
+      "distance_km": 1741,
+      "weight_kg": 330.0,
+      "mode": "Air",
+      "avg_load_pct": 86.3
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-046",
+    "input": {
+      "distance_km": 82,
+      "weight_kg": 182.8,
+      "mode": "Rail",
+      "avg_load_pct": 46.2
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-047",
+    "input": {
+      "distance_km": 1383,
+      "weight_kg": 300.0,
+      "mode": "Road",
+      "avg_load_pct": 86.3
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-048",
+    "input": {
+      "distance_km": 1227,
+      "weight_kg": 468.7,
+      "mode": "Road",
+      "avg_load_pct": 68.1
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-049",
+    "input": {
+      "distance_km": 1500,
+      "weight_kg": 321.3,
+      "mode": "Rail",
+      "avg_load_pct": 71.0
+    },
+    "expected_label_delayed": 1,
+    "model_target": "delay_prediction"
+  },
+  {
+    "test_id": "LG-TC-050",
+    "input": {
+      "distance_km": 207,
+      "weight_kg": 80.8,
+      "mode": "Road",
+      "avg_load_pct": 83.4
+    },
+    "expected_label_delayed": 0,
+    "model_target": "delay_prediction"
+  }
+]
