@@ -1,0 +1,10 @@
+{
+  "model": "LogisticRegression (balanced baseline)",
+  "cv_roc_auc_mean": 0.5139,
+  "cv_roc_auc_std": 0.0303,
+  "test_accuracy": 0.4833,
+  "test_precision": 0.25,
+  "test_recall": 0.3774,
+  "test_f1": 0.3008,
+  "test_roc_auc": 0.4478
+}
