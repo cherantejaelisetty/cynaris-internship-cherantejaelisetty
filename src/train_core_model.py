@@ -23,7 +23,8 @@ from src.data_loader import get_features_and_target, load_and_merge_data
 from src.preprocessing import build_preprocessor
 
 MODELS_DIR = Path("models")
-OUTPUT_DIR = Path("outputs/core")
+OUTPUT_DIR = Path("outputs/week2")
+BASELINE_METRICS_PATH = Path("outputs/baseline/baseline_metrics.json")
 ACCEPTANCE_ACCURACY_TARGET = 0.78
 
 
@@ -169,8 +170,15 @@ def train_and_evaluate() -> None:
     y_proba = best_pipeline.predict_proba(X_test)[:, 1]
 
     test_accuracy = float(accuracy_score(y_test, y_pred))
+    baseline_cv_roc_auc = None
+    if BASELINE_METRICS_PATH.exists():
+        with open(BASELINE_METRICS_PATH, "r", encoding="utf-8") as f:
+            baseline_cv_roc_auc = json.load(f).get("cv_roc_auc_mean")
+
     metrics = {
         "best_model": best_name,
+        "baseline_cv_roc_auc": baseline_cv_roc_auc,
+        "best_cv_roc_auc": round(best_cv_score, 4),
         "acceptance_target_accuracy": ACCEPTANCE_ACCURACY_TARGET,
         "meets_accuracy_target": test_accuracy >= ACCEPTANCE_ACCURACY_TARGET,
         "test_accuracy": round(test_accuracy, 4),
@@ -188,7 +196,7 @@ def train_and_evaluate() -> None:
     print("\n=== CLASSIFICATION REPORT ===")
     print(classification_report(y_test, y_pred, target_names=["On-Time (0)", "Delayed (1)"], zero_division=0))
 
-    metrics_path = OUTPUT_DIR / "core_metrics.json"
+    metrics_path = OUTPUT_DIR / "core_model_metrics_v2.json"
     with open(metrics_path, "w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)
 

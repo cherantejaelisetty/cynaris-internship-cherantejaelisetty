@@ -1,0 +1,32 @@
+{
+  "best_model": "XGBoost",
+  "baseline_cv_roc_auc": 0.5139,
+  "best_cv_roc_auc": 0.5237,
+  "acceptance_target_accuracy": 0.78,
+  "meets_accuracy_target": false,
+  "test_accuracy": 0.6722,
+  "test_precision": 0.2857,
+  "test_recall": 0.0755,
+  "test_f1": 0.1194,
+  "test_roc_auc": 0.4819,
+  "cv_candidates": [
+    {
+      "model": "RandomForest",
+      "cv_accuracy_mean": 0.7014,
+      "cv_roc_auc_mean": 0.5233,
+      "cv_f1_mean": 0.0175
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_accuracy_mean": 0.675,
+      "cv_roc_auc_mean": 0.5106,
+      "cv_f1_mean": 0.1455
+    },
+    {
+      "model": "XGBoost",
+      "cv_accuracy_mean": 0.6944,
+      "cv_roc_auc_mean": 0.5237,
+      "cv_f1_mean": 0.1801
+    }
+  ]
+}
