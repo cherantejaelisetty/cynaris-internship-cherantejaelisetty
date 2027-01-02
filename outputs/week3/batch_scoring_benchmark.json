@@ -1,0 +1,9 @@
+{
+  "rows_scored": 1000,
+  "elapsed_seconds": 0.2832,
+  "target_under_seconds": 30.0,
+  "passed_sla": true,
+  "threshold_used": 0.2,
+  "predicted_delayed_count": 588,
+  "predicted_on_time_count": 412
+}
