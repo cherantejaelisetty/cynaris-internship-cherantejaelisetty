@@ -1,0 +1,27 @@
+{
+  "model_version": "v3.0",
+  "model_type": "XGBoost (scale_pos_weight + tuned threshold)",
+  "scale_pos_weight": 2.4286,
+  "best_params": {
+    "classifier__subsample": 0.8,
+    "classifier__n_estimators": 100,
+    "classifier__min_child_weight": 3,
+    "classifier__max_depth": 5,
+    "classifier__learning_rate": 0.1,
+    "classifier__colsample_bytree": 0.7
+  },
+  "cv_best_roc_auc": 0.5274,
+  "optimal_threshold": 0.2,
+  "test_roc_auc": 0.4925,
+  "test_pr_auc": 0.3356,
+  "test_accuracy": 0.3778,
+  "delayed_precision": 0.2878,
+  "delayed_recall": 0.7547,
+  "delayed_f1": 0.4167,
+  "confusion_matrix": {
+    "tn": 28,
+    "fp": 99,
+    "fn": 13,
+    "tp": 40
+  }
+}
